@@ -1,0 +1,4 @@
+- **Nom** : Météore
+- **Recette** : 100 % Magie
+- **Forme** : coûteux
+- **Effet** : dégâts ×1,2 ; l'armée perd 15 % des dégâts infligés

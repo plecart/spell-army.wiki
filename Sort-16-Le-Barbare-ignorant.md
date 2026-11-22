@@ -1,0 +1,4 @@
+- **Nom** : Le Barbare ignorant
+- **Recette** : 100 % Magie
+- **Forme** : inversé
+- **Effet** : dégâts ×1,0

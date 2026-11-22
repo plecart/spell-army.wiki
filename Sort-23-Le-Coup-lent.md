@@ -1,0 +1,4 @@
+- **Nom** : Le Coup lent
+- **Recette** : 100 % Vitesse
+- **Forme** : inversé
+- **Effet** : dégâts ×1,0

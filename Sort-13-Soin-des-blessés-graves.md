@@ -1,0 +1,4 @@
+- **Nom** : Soin des blessés graves
+- **Recette** : 100 % Magie
+- **Forme** : selon les blessures de l'armée
+- **Effet** : soin ×0,6 (armée intacte) → ×1,6 (armée presque morte)

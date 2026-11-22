@@ -1,0 +1,4 @@
+- **Nom** : Coup d'épée
+- **Recette** : 100 % Force
+- **Forme** : sûr
+- **Effet** : dégâts ×1,0

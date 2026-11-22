@@ -1,0 +1,4 @@
+- **Nom** : Les golems se relèvent
+- **Recette** : 100 % Vie
+- **Forme** : selon la part de golems
+- **Effet** : soin ×(0,6 + 4 × part de golems)

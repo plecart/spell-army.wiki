@@ -1,0 +1,4 @@
+- **Nom** : Appel du clan
+- **Recette** : meilleure stat
+- **Forme** : selon la part de la classe du lanceur
+- **Effet** : dégâts ×(0,4 + 3,5 × part de sa classe)

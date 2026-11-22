@@ -1,0 +1,4 @@
+- **Nom** : Prière
+- **Recette** : 20 % Force + 80 % Magie
+- **Forme** : sûr
+- **Effet** : vol de vie : dégâts ×0,4 + soin ×0,6

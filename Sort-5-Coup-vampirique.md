@@ -1,0 +1,4 @@
+- **Nom** : Coup vampirique
+- **Recette** : 100 % Force
+- **Forme** : sûr
+- **Effet** : vol de vie : dégâts ×0,5 + soin ×0,5
