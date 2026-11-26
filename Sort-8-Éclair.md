@@ -1,4 +1,0 @@
-- **Nom** : Éclair
-- **Recette** : 70 % Magie + 30 % Vitesse
-- **Forme** : sûr
-- **Effet** : dégâts ×1,0

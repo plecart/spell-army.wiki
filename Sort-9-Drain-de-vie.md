@@ -1,4 +1,0 @@
-- **Nom** : Drain de vie
-- **Recette** : 100 % Magie
-- **Forme** : sûr
-- **Effet** : vol de vie : dégâts ×0,5 + soin ×0,5

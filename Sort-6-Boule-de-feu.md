@@ -1,4 +1,0 @@
-- **Nom** : Boule de feu
-- **Recette** : 100 % Magie
-- **Forme** : sûr
-- **Effet** : dégâts ×1,0

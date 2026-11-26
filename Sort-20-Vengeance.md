@@ -1,4 +1,0 @@
-- **Nom** : Vengeance
-- **Recette** : 100 % Vie
-- **Forme** : sûr
-- **Effet** : dégâts ×1,4 du dernier coup du monstre

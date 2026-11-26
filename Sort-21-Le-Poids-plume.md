@@ -1,4 +1,0 @@
-- **Nom** : Le Poids plume
-- **Recette** : 100 % Force
-- **Forme** : inversé
-- **Effet** : dégâts ×1,0

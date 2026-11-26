@@ -1,4 +1,0 @@
-- **Nom** : Coup de marteau
-- **Recette** : 100 % Force
-- **Forme** : selon la Vie du monstre
-- **Effet** : dégâts ×1,4 (monstre intact) → ×0,4 (monstre à bout)

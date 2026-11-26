@@ -1,4 +1,0 @@
-- **Nom** : Talent caché
-- **Recette** : meilleure stat
-- **Forme** : sûr
-- **Effet** : dégâts ×0,85

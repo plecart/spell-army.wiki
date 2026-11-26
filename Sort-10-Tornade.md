@@ -1,4 +1,0 @@
-- **Nom** : Tornade
-- **Recette** : 100 % Vitesse
-- **Forme** : sûr
-- **Effet** : dégâts ×1,0

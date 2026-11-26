@@ -1,4 +1,0 @@
-- **Nom** : Rage du désespoir
-- **Recette** : 100 % Force
-- **Forme** : selon les blessures de l'armée
-- **Effet** : dégâts ×0,5 (armée intacte) → ×1,5 (armée presque morte)

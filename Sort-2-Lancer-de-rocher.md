@@ -1,4 +1,0 @@
-- **Nom** : Lancer de rocher
-- **Recette** : 40 % Vie + 60 % Force
-- **Forme** : sûr
-- **Effet** : dégâts ×1,0

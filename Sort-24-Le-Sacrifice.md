@@ -1,4 +1,0 @@
-- **Nom** : Le Sacrifice
-- **Recette** : 100 % Vie
-- **Forme** : inversé
-- **Effet** : soin ×1,1

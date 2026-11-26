@@ -1,4 +1,0 @@
-- **Nom** : Charge
-- **Recette** : 50 % Force + 50 % Vitesse
-- **Forme** : coûteux
-- **Effet** : dégâts ×1,15 ; l'armée perd 10 % des dégâts infligés

@@ -1,4 +1,0 @@
-- **Nom** : Cri de ralliement
-- **Recette** : 100 % Vie
-- **Forme** : sûr
-- **Effet** : soin ×0,2 de la Vie maximale de l'armée

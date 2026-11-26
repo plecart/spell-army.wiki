@@ -1,4 +1,0 @@
-- **Nom** : Le Rebouteux
-- **Recette** : 100 % Magie
-- **Forme** : inversé
-- **Effet** : soin ×1,2

@@ -1,4 +1,0 @@
-- **Nom** : Soin
-- **Recette** : 100 % Magie
-- **Forme** : sûr
-- **Effet** : soin ×1,2
